@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PromptUI — Mini AI Frontend Helper</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Component 1: Responsive Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="brand">Prompt<span>UI</span></a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#generator">Helper</a>
+        <a href="#components">Components</a>
+        <a href="#personalize">Personalize</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Component 2: Hero Section with Personalization -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="badge" id="welcome-badge">Welcome, Developer</p>
+          <h1>Build Clean Frontend Components Faster with AI</h1>
+          <p class="subtitle">
+            Generate tailored UI copy, starter component ideas, and visual wireframe previews in seconds—customized to your current project focus.
+          </p>
+          <div class="hero-actions">
+            <a href="#generator" class="btn btn-primary">Launch AI Helper</a>
+            <a href="#personalize" class="btn btn-secondary">Set Preferences</a>
+          </div>
+        </div>
+
+        <!-- Component 3: Personalization Form Card -->
+        <aside class="panel" id="personalize">
+          <h2>Personalize Your Workspace</h2>
+          <p class="panel-desc">Saved locally in your browser so your dashboard adapts automatically.</p>
+          <form id="personalize-form" class="form-stack">
+            <label for="user-name">Your Name</label>
+            <input type="text" id="user-name" placeholder="e.g., Austine" required />
+
+            <label for="user-focus">Primary Focus</label>
+            <select id="user-focus">
+              <option value="Frontend Web Development">Frontend Web Development</option>
+              <option value="E-Commerce & Product UI">E-Commerce & Product UI</option>
+              <option value="Portfolio & Landing Pages">Portfolio & Landing Pages</option>
+              <option value="Dashboard & Analytics">Dashboard & Analytics</option>
+            </select>
+
+            <button type="submit" class="btn btn-primary full-width">Save Profile</button>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <!-- AI Helper Generator Section -->
+    <section class="section" id="generator">
+      <div class="container">
+        <div class="section-header">
+          <h2>AI Component & Copy Helper</h2>
+          <p>Describe what you are building to generate tailored UI copy, layout recommendations, and an AI-styled visual card.</p>
+        </div>
+
+        <form id="ai-form" class="generator-bar">
+          <input
+            type="text"
+            id="prompt-input"
+            placeholder="e.g., A pricing section for a student productivity app..."
+            required
+          />
+          <select id="component-type" aria-label="Component Type">
+            <option value="Hero Section">Hero Section</option>
+            <option value="Feature Card">Feature Card</option>
+            <option value="Signup Form">Signup Form</option>
+            <option value="Navbar">Navbar</option>
+          </select>
+          <button type="submit" class="btn btn-primary">Generate</button>
+        </form>
+
+        <!-- Dynamic AI Output Area -->
+        <div id="ai-output" class="ai-result-box" aria-live="polite">
+          <div class="ai-preview-visual" id="ai-visual">
+            <span>AI Visual Preview</span>
+          </div>
+          <div class="ai-preview-copy">
+            <span class="tag" id="output-tag">Ready</span>
+            <h3 id="output-title">Enter a prompt above to generate UI copy & layout tips</h3>
+            <p id="output-body">
+              Your generated headline, recommended CSS layout pattern, and accessibility checklist will appear here.
+            </p>
+            <pre class="code-box"><code id="output-code">&lt;section class="ai-card"&gt;Your generated snippet appears here&lt;/section&gt;</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Component 4: Showcase Cards Grid -->
+    <section class="section alt-bg" id="components">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="cards-heading">Recommended Starter Components</h2>
+          <p>Curated layouts tailored to your saved focus area.</p>
+        </div>
+        <div class="cards-grid" id="cards-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>PromptUI — Mini AI Frontend Helper Project &bull; Built with HTML, CSS &amp; JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
