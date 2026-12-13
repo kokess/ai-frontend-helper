@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PromptUI — Mini AI Frontend Helper</title>
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
   <!-- Component 1: Responsive Navbar -->
   <header class="navbar">
@@ -27,7 +29,8 @@
           <p class="badge" id="welcome-badge">Welcome, Developer</p>
           <h1>Build Clean Frontend Components Faster with AI</h1>
           <p class="subtitle">
-            Generate tailored UI copy, starter component ideas, and visual wireframe previews in seconds—customized to your current project focus.
+            Generate tailored UI copy, starter component ideas, and visual wireframe previews in seconds—customized to
+            your current project focus.
           </p>
           <div class="hero-actions">
             <a href="#generator" class="btn btn-primary">Launch AI Helper</a>
@@ -61,17 +64,20 @@
     <section class="section" id="generator">
       <div class="container">
         <div class="section-header">
-          <h2>AI Component & Copy Helper</h2>
-          <p>Describe what you are building to generate tailored UI copy, layout recommendations, and an AI-styled visual card.</p>
+          <h2>AI Component &amp; Copy Helper</h2>
+          <p>Describe what you are building to generate tailored UI copy, layout recommendations, and an AI-styled
+            visual card.</p>
+        </div>
+
+        <div class="api-key-bar" style="margin-bottom: 0.75rem;">
+          <input type="password" id="openai-key"
+            placeholder="Optional: Paste OpenAI API key (sk-...) for live AI responses, or leave blank for offline mode"
+            style="width: 100%;" aria-label="Optional OpenAI API Key" />
         </div>
 
         <form id="ai-form" class="generator-bar">
-          <input
-            type="text"
-            id="prompt-input"
-            placeholder="e.g., A pricing section for a student productivity app..."
-            required
-          />
+          <input type="text" id="prompt-input" placeholder="e.g., A pricing section for a student productivity app..."
+            required />
           <select id="component-type" aria-label="Component Type">
             <option value="Hero Section">Hero Section</option>
             <option value="Feature Card">Feature Card</option>
@@ -88,11 +94,12 @@
           </div>
           <div class="ai-preview-copy">
             <span class="tag" id="output-tag">Ready</span>
-            <h3 id="output-title">Enter a prompt above to generate UI copy & layout tips</h3>
+            <h3 id="output-title">Enter a prompt above to generate UI copy &amp; layout tips</h3>
             <p id="output-body">
               Your generated headline, recommended CSS layout pattern, and accessibility checklist will appear here.
             </p>
-            <pre class="code-box"><code id="output-code">&lt;section class="ai-card"&gt;Your generated snippet appears here&lt;/section&gt;</code></pre>
+            <pre
+              class="code-box"><code id="output-code">&lt;section class="ai-card"&gt;Your generated snippet appears here&lt;/section&gt;</code></pre>
           </div>
         </div>
       </div>
@@ -118,4 +125,5 @@
 
   <script src="script.js"></script>
 </body>
+
 </html>
